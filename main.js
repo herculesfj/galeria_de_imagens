@@ -9,11 +9,11 @@ const files = ['pic1.jpg', 'pic2.jpg', 'pic3.jpg', 'pic4.jpg', 'pic5.jpg'];
 
 
 const alts = {
-  'pic1.jpg': 'Hobbiton (Matamata) — O Condado',
-  'pic2.jpg': 'Mount Sunday / Edoras — Vale do Rangitata',
-  'pic3.jpg': 'Pūtangirua Pinnacles — Caminhos dos Mortos',
-  'pic4.jpg': 'Mount Ngauruhoe — Monte da Perdição',
-  'pic5.jpg': 'Fiordland — “Misty Mountains”'
+  'pic1.jpg': 'Gandalf',
+  'pic2.jpg': 'Primeiro Filme',
+  'pic3.jpg': 'Aragorn',
+  'pic4.jpg': 'A Sociedade do Anel',
+  'pic5.jpg': 'Legolas'
 };
 
 
